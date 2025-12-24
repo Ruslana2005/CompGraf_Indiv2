@@ -1,0 +1,10 @@
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\bin\Release\CompGraphicsInd02_Savelev.exe.config
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\bin\Release\CompGraphicsInd02_Savelev.exe
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\bin\Release\CompGraphicsInd02_Savelev.pdb
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\obj\Release\CompGraphicsInd02.csproj.AssemblyReference.cache
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\obj\Release\CompGraphicsInd02.CornellRoom.resources
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\obj\Release\CompGraphicsInd02_Savelev.Properties.Resources.resources
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\obj\Release\CompGraphicsInd02.csproj.GenerateResource.cache
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\obj\Release\CompGraphicsInd02.csproj.CoreCompileInputs.cache
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\obj\Release\CompGraphicsInd02_Savelev.exe
+D:\Загрузки\CompGraphicsLabs-master (1)\CompGraphicsLabs-master\CompGraphicsInd02_Savelev\CompGraphicsInd02_Savelev\obj\Release\CompGraphicsInd02_Savelev.pdb
